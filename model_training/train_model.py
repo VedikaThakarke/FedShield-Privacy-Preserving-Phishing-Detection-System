@@ -22,6 +22,7 @@ print("✅ Starting Model Training...")
 
 data = arff.loadarff("../data/Training Dataset.arff")
 df = pd.DataFrame(data[0])
+df = df.apply(pd.to_numeric)
 
 # Decode bytes
 for column in df.columns:
